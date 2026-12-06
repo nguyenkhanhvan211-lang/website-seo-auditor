@@ -1,0 +1,72 @@
+{
+  "mode": "url | design",
+  "target_name": "Tên Website hoặc Tên Trang Giao Diện",
+  "url": "https://example.com (để trống nếu chấm từ ảnh giao diện)",
+  "preview_image_path": "/duong/dan/anh/mockup.png (tùy chọn, dùng để nhúng ảnh đối chiếu vào báo cáo HTML)",
+  "detected_industry": "Lĩnh vực nhận diện (vd: Giáo dục, Tư vấn dịch vụ, Thương mại điện tử...)",
+  "audited_at": "03/12/2026 20:30",
+  "executive_summary": "Tóm tắt 3-4 câu về điểm mạnh nhất, lỗ hổng lớn nhất và tiềm năng cải thiện của website/giao diện.",
+  "lighthouse": {
+    "engine": "Unlighthouse (Google Lighthouse Real Browser)",
+    "device": "mobile",
+    "pages_scanned": 1,
+    "scores": {
+      "performance": 88,
+      "accessibility": 92,
+      "best_practices": 96,
+      "seo": 91
+    },
+    "core_web_vitals": {
+      "fcp": "1.1 s",
+      "lcp": "2.2 s",
+      "cls": "0.00",
+      "tbt": "40 ms",
+      "speed_index": "1.6 s"
+    },
+    "pages": [
+      {
+        "path": "/",
+        "performance": 88,
+        "accessibility": 92,
+        "best_practices": 96,
+        "seo": 91
+      }
+    ],
+    "top_failed_audits": [
+      "Render-blocking resources — Trì hoãn tải 13 file script"
+    ]
+  },
+  "pillars": [
+    {
+      "name": "Tên Trụ Cột (vd: Technical SEO & Hiệu năng)",
+      "summary": "Nhận xét ngắn 1 câu cho trụ cột này",
+      "criteria": [
+        {
+          "code": "T1",
+          "name": "Tên tiêu chí",
+          "score": 4,
+          "max_score": 5,
+          "status": "pass | warn | fail",
+          "finding": "Mô tả hiện trạng thực tế quan sát/đo được (kèm số liệu cụ thể).",
+          "impact": "Giải thích ngắn gọn ảnh hưởng tới Google SEO hoặc trải nghiệm khách hàng.",
+          "recommendation": "Gợi ý chỉnh sửa chi tiết, thực tế, dễ áp dụng ngay.",
+          "example_fix": "Tùy chọn: Đoạn code HTML/Meta/Schema mẫu hoặc câu Copywriting viết lại (Before -> After)."
+        }
+      ]
+    }
+  ],
+  "roadmap": {
+    "quick_wins": [
+      "Hành động sửa nhanh trong 1-2 ngày nhưng tác động lớn"
+    ],
+    "medium_term": [
+      "Hành động tối ưu trong 1-2 tuần"
+    ],
+    "long_term": [
+      "Hành động chiến lược dài hạn (Content cluster, Schema nâng cao...)"
+    ]
+  },
+  "dev_handoff_checklist": [
+    "Dành cho Mode Design/Ảnh: Những yêu cầu kỹ thuật Dev bắt buộc phải làm khi chuyển ảnh thiết kế sang HTML"
+  ]
+}
